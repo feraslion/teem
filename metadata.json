@@ -1,0 +1,6 @@
+{
+  "name": "Capital Ledger",
+  "description": "An enterprise-grade financial and institutional accounting system containing multi-view dashboards, real-time USD/LBP currency converters, invoice controls, payroll registries, inventory logs, and comprehensive financial reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
